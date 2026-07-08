@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Visual Match Replicator"
+  short_description: "High-fidelity UI replication with screenshot QA"
+  default_prompt: "Use $ui-visual-match-replicator to replicate this UI screenshot into a static demo and run screenshot comparison."

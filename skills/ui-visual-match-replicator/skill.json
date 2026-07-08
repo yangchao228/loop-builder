@@ -1,0 +1,13 @@
+{
+  "slug": "ui-visual-match-replicator",
+  "title": "UI Visual Match Replicator",
+  "category": "frontend",
+  "summary": "High-fidelity UI visual replication with screenshot QA, visual difference ranking, controlled visual rounds, and human approval gates.",
+  "keywords": ["UI visual replication", "screenshot QA", "visual match", "frontend", "Agent Loop", "Plan-Execute-Verify", "Codex"],
+  "user_needs": ["Replicate a UI screenshot into a frontend implementation", "Compare rendered pages with target images", "Run controlled multi-round visual QA", "Keep UI changes scoped and auditable"],
+  "source_dir": "skills/ui-visual-match-replicator",
+  "entry": "SKILL.md",
+  "package_strategy": "on-demand",
+  "package_format": "skill",
+  "status": "ready"
+}
