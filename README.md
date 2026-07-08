@@ -1,5 +1,7 @@
 # loop-builder
 
+![loop-builder project infographic](assets/loop-builder-infographic-en.png)
+
 `loop-builder` is an open-source Codex Skill for turning a loose task into a controllable Agent Loop.
 
 It helps decide whether a task should stay as a one-shot prompt, become a checklist, become a Human-in-the-Loop workflow, become a full loop package, or graduate into a dedicated reusable Skill.

@@ -1,5 +1,7 @@
 # loop-builder
 
+![loop-builder 项目信息图](assets/loop-builder-infographic-zh.png)
+
 `loop-builder` 是一个开源 Codex Skill，用来把一句模糊任务转成可控制、可验证、可停止、可交接的 Agent Loop。
 
 它不追求把所有任务都自动化，而是先判断任务到底适合什么产物：一次性 Prompt、Checklist、Human-in-the-Loop 流程、完整 Loop 脚手架、专用 Agent 包，还是值得长期复用的专用 Skill。
