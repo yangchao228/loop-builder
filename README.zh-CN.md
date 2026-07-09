@@ -30,14 +30,29 @@
 ├── skills/
 │   └── ui-visual-match-replicator/
 ├── case-studies/
-│   └── ui-visual-match-replicator.md
+│   ├── ui-visual-match-replicator.md
+│   └── ui-visual-match-replicator.zh-CN.md
 ├── scripts/
 │   └── validate_skill.sh
 ├── README.md
+├── CONTRIBUTING.zh-CN.md
 ├── CONTRIBUTING.md
+├── DISCLAIMER.zh-CN.md
 ├── DISCLAIMER.md
 └── LICENSE
 ```
+
+## 中文文档
+
+- [贡献指南](CONTRIBUTING.zh-CN.md)
+- [免责声明](DISCLAIMER.zh-CN.md)
+- [UI Visual Match Replicator 案例说明](case-studies/ui-visual-match-replicator.zh-CN.md)
+
+英文版入口：
+
+- [Contributing](CONTRIBUTING.md)
+- [Disclaimer](DISCLAIMER.md)
+- [UI Visual Match Replicator case study](case-studies/ui-visual-match-replicator.md)
 
 ## 安装
 
@@ -84,7 +99,7 @@ ln -s "$(pwd)/skills/ui-visual-match-replicator" ~/.codex/skills/ui-visual-match
 -> 可安装的视觉验收闭环
 ```
 
-完整说明见 [case-studies/ui-visual-match-replicator.md](case-studies/ui-visual-match-replicator.md)。
+中文说明见 [case-studies/ui-visual-match-replicator.zh-CN.md](case-studies/ui-visual-match-replicator.zh-CN.md)，英文说明见 [case-studies/ui-visual-match-replicator.md](case-studies/ui-visual-match-replicator.md)。
 
 ## 验证
 
