@@ -1,5 +1,9 @@
 # loop-builder
 
+<p align="right">
+  <a href="README.zh-CN.md">中文 README</a>
+</p>
+
 ![loop-builder project infographic](assets/loop-builder-infographic-en.png)
 
 `loop-builder` is an open-source Codex Skill for turning a loose task into a controllable Agent Loop.
