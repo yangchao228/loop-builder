@@ -4,6 +4,8 @@
   <a href="README.zh-CN.md">中文 README</a>
 </p>
 
+> Looking for the current public Loop Builder? Use the English public package maintained in [My Open Skills](https://github.com/yangchao228/my_open_skills/tree/main/skills/engineering/loop-builder). This repository documents the original implementation and its UI visual replication case study. The published v1.0.1 package is the recommended starting point for new users.
+
 ![loop-builder project infographic](assets/loop-builder-infographic-en.png)
 
 `loop-builder` is an open-source Codex Skill for turning a loose task into a controllable Agent Loop.
@@ -45,7 +47,9 @@ The repository also includes `ui-visual-match-replicator` as a representative ge
 
 ## Install
 
-Clone this repository, then install the main Skill by copying or symlinking the repository root into your Codex skills directory:
+For new installations, start with the [current public English Loop Builder package](https://github.com/yangchao228/my_open_skills/tree/main/skills/engineering/loop-builder) and its [installation and trial guide](https://github.com/yangchao228/my_open_skills/blob/main/docs/install-and-trial.md).
+
+The following command is for the original historical implementation in this repository, not the recommended current public package. Clone this repository, then copy or symlink its root:
 
 ```bash
 ln -s "$(pwd)" ~/.codex/skills/loop-builder
@@ -61,7 +65,7 @@ You can also copy the directories instead of using symlinks.
 
 ## Quick Start
 
-Ask for a loop design in natural language:
+For the current public package, see the [English workflow guide and weekly project review example](https://github.com/yangchao228/my_open_skills/blob/main/skills/engineering/README.md#loop-builder). Once installed, ask for a loop design in natural language:
 
 ```text
 Use $loop-builder to turn this recurring task into a controllable Codex Loop.

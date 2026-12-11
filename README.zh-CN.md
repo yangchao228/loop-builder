@@ -1,5 +1,7 @@
 # loop-builder
 
+> 想使用当前公开版 Loop Builder？请从 [My Open Skills 英文正式包](https://github.com/yangchao228/my_open_skills/tree/main/skills/engineering/loop-builder) 开始。本仓库保留原始实现及 UI 视觉复刻案例；新用户推荐从已发布的 1.0.1 版本开始。
+
 ![loop-builder 项目信息图](assets/loop-builder-infographic-zh.png)
 
 `loop-builder` 是一个开源 Codex Skill，用来把一句模糊任务转成可控制、可验证、可停止、可交接的 Agent Loop。
@@ -56,7 +58,9 @@
 
 ## 安装
 
-克隆仓库后，把仓库根目录复制或软链接到 Codex skills 目录：
+新用户请优先使用 [当前公开英文正式包](https://github.com/yangchao228/my_open_skills/tree/main/skills/engineering/loop-builder)，并参考 [安装与试用说明](https://github.com/yangchao228/my_open_skills/blob/main/docs/install-and-trial.md)。
+
+以下命令仅用于保留的历史实现，并非当前公开版推荐安装方式。克隆本仓库后，把仓库根目录复制或软链接到 Codex skills 目录：
 
 ```bash
 ln -s "$(pwd)" ~/.codex/skills/loop-builder
@@ -72,7 +76,7 @@ ln -s "$(pwd)/skills/ui-visual-match-replicator" ~/.codex/skills/ui-visual-match
 
 ## 快速开始
 
-设计一个可控 Loop：
+当前公开版的英文工作流说明和项目周报示例见 [Loop Builder 指南](https://github.com/yangchao228/my_open_skills/blob/main/skills/engineering/README.md#loop-builder)。安装后，可使用自然语言设计可控 Loop：
 
 ```text
 请使用 $loop-builder，把这个反复出现的任务做成一个可控 Codex Loop。
